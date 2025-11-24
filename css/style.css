@@ -1,0 +1,33 @@
+
+/* style.css - custom styles for WebPet (Fase 2)
+   Comentários explicativos foram adicionados para facilitar a leitura do código.
+*/
+body {
+  padding-top: 70px; /* espaço para a navbar fixa */
+}
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.footer {
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+  border-top: 1px solid #e9ecef;
+  margin-top: 40px;
+}
+.product-img {
+  max-width: 100%;
+  height: auto;
+}
+.required::after {
+  content: " *";
+  color: #d00;
+}
+/* Acessibilidade: foco visível nos elementos interativos */
+a:focus, button:focus, input:focus, select:focus, textarea:focus {
+  outline: 3px solid #000000;
+  outline-offset: 2px;
+}

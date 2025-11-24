@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebPet - Petshop Online</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar fixa no topo -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top" role="navigation" aria-label="Menu principal">
+    <div class="container">
+      <a class="navbar-brand header-logo" href="index.html">
+        <img src="imagens/logo.svg" alt="Logotipo WebPet" width="100" />
+        <span>WebPet</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="cadastro.html">Cadastro</a></li>
+          <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main class="container mt-4" role="main">
+
+<section>
+  <h2>Produtos</h2>
+  <p>Abaixo estão os produtos disponíveis, organizados por categoria.</p>
+
+  <h3 class="mt-4">Acessórios</h3>
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card mb-3" aria-label="Produto Brinquedo">
+        <img src="imagens/brinquedo.svg" class="card-img-top" alt="Brinquedo interativo para cães">
+        <div class="card-body">
+          <h5 class="card-title">Brinquedo Interativo</h5>
+          <p class="card-text">Brinquedo de borracha resistente. Indicado para cães de todos os portes.</p>
+          <p class="card-text"><strong>R$ 29,90</strong></p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card mb-3" aria-label="Produto Roupa">
+        <img src="imagens/roupa.svg" class="card-img-top" alt="Roupa para pets">
+        <div class="card-body">
+          <h5 class="card-title">Roupa de Inverno</h5>
+          <p class="card-text">Casaco quentinho para passeios em dias frios.</p>
+          <p class="card-text"><strong>R$ 49,90</strong></p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card mb-3" aria-label="Produto Cama">
+        <img src="imagens/cama.svg" class="card-img-top" alt="Cama pet confortável">
+        <div class="card-body">
+          <h5 class="card-title">Cama Pet Confort</h5>
+          <p class="card-text">Cama macia e lavável, disponível em vários tamanhos.</p>
+          <p class="card-text"><strong>R$ 89,90</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="mt-4">Rações</h3>
+  <div class="row">
+    <div class="col-md-6">
+      <div class="card mb-3" aria-label="Ração 1">
+        <img src="imagens/racao1.svg" class="card-img-top" alt="Ração balanceada para cães adultos">
+        <div class="card-body">
+          <h5 class="card-title">Ração Premium 1</h5>
+          <p class="card-text">Ração balanceada para cães adultos.</p>
+          <p class="card-text"><strong>R$ 129,90</strong></p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card mb-3" aria-label="Ração 2">
+        <img src="imagens/racao2.svg" class="card-img-top" alt="Ração para filhotes">
+        <div class="card-body">
+          <h5 class="card-title">Ração Premium 2</h5>
+          <p class="card-text">Ração para cães filhotes com vitaminas essenciais.</p>
+          <p class="card-text"><strong>R$ 119,90</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="mt-4">Higiene e Limpeza</h3>
+  <div class="row">
+    <div class="col-md-6">
+      <div class="card mb-3" aria-label="Tapete Higiênico">
+        <img src="imagens/tapete.svg" class="card-img-top" alt="Tapete higiênico absorvente">
+        <div class="card-body">
+          <h5 class="card-title">Tapete Higiênico</h5>
+          <p class="card-text">Pacote com 20 unidades, alta absorção.</p>
+          <p class="card-text"><strong>R$ 39,90</strong></p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card mb-3" aria-label="Fraldas">
+        <img src="imagens/fralda.svg" class="card-img-top" alt="Fraldas para pets">
+        <div class="card-body">
+          <h5 class="card-title">Fraldas para Pets</h5>
+          <p class="card-text">Fraldas descartáveis para cães em diferentes tamanhos.</p>
+          <p class="card-text"><strong>R$ 34,90</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <footer class="footer bg-light">
+    <div class="container">
+      <p>© 2025 WebPet - Todos os direitos reservados.</p>
+      <p>Desenvolvido por Gustavo Campos</p>
+      <p><a href="ajuda.html">Arquivo de ajuda</a></p>
+    </div>
+  </footer>
+  <!-- Bootstrap JS (requires Popper) and custom scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/scripts.js"></script>
+</body>
+</html>
